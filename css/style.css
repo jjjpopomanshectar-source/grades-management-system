@@ -4,7 +4,7 @@ body {
     min-height: 100vh;
     /* خلفية متدرجة بألوان تكنولوجية مع شبكة هندسية خفيفة */
     background-color: #0b132b;
-    background-image: 
+    background-image:
         radial-gradient(circle at 15% 50%, rgba(28, 110, 140, 0.25) 0%, transparent 45%),
         radial-gradient(circle at 85% 30%, rgba(58, 134, 255, 0.2) 0%, transparent 45%),
         linear-gradient(rgba(255, 255, 255, 0.03) 1px, transparent 1px),
@@ -101,7 +101,7 @@ body {
 }
 
 .students-container {
-    max-height: 330px;
+    max-height: 360px;
     overflow-y: auto;
     padding-left: 5px;
 }
