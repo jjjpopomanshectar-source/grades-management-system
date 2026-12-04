@@ -3,32 +3,40 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>نظام إدارة النتائج الأكاديمية | الجامعة التكنولوجية</title>
-    <!-- خط تجوال العربي الاحترافي -->
+    <title>نظام إدارة النتائج الأكاديمية | البوابة الجامعية</title>
+    <!-- خط كايرو العربي -->
     <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@400;600;700;800&display=swap" rel="stylesheet">
     <!-- Bootstrap 5 RTL -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.rtl.min.css">
     <!-- Bootstrap Icons -->
     <link rel="stylesheet" href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css">
-    <!-- ملف التنسيقات الخاص بنا -->
+    <!-- ملف التنسيقات -->
     <link rel="stylesheet" href="css/style.css">
 </head>
 <body>
 
-    <!-- شريط علوي (Navbar) -->
-    <nav class="navbar navbar-expand-lg tech-navbar mb-4">
+    <!-- شريط علوي جامعي -->
+    <div class="top-utility-bar py-1">
+        <div class="container d-flex justify-content-between align-items-center flex-wrap gap-2 small">
+            <span><i class="bi bi-mortarboard-fill text-gold me-1"></i> شؤون التعليم والطلاب والنتائج</span>
+            <span><i class="bi bi-shield-check text-gold me-1"></i> نظام رصد ومراجعة النتائج</span>
+        </div>
+    </div>
+
+    <!-- شريط التنقل الرئيسي (Navbar) -->
+    <nav class="navbar navbar-expand-lg campus-navbar mb-4">
         <div class="container">
-            <a class="navbar-brand d-flex align-items-center gap-2 text-white fw-bold" href="#">
-                <div class="logo-box">
-                    <i class="bi bi-cpu-fill text-info fs-4"></i>
+            <a class="navbar-brand d-flex align-items-center gap-3 text-white fw-bold" href="#">
+                <div class="campus-emblem">
+                    <i class="bi bi-bank2 text-gold fs-4"></i>
                 </div>
                 <div>
-                    <span class="d-block fs-5">نظام إدارة النتائج الذكي</span>
-                    <small class="text-info fw-normal" style="font-size: 0.75rem;">بوابة الشؤون الأكاديمية - الجامعة التكنولوجية</small>
+                    <span class="d-block fs-5 fw-extrabold">نظام إدارة النتائج الأكاديمية</span>
+                    <small class="text-gold-light fw-normal" style="font-size: 0.78rem;">بوابة الشؤون الأكاديمية والخدمات الطلابية</small>
                 </div>
             </a>
-            <span class="badge bg-info text-dark px-3 py-2 rounded-pill fw-bold">
-                <i class="bi bi-shield-check me-1"></i> نظام محمي
+            <span class="badge bg-gold text-navy px-3 py-2 rounded-pill fw-bold">
+                <i class="bi bi-check2-circle me-1"></i> بوابة النتائج
             </span>
         </div>
     </nav>
@@ -41,10 +49,10 @@
                 <div class="d-flex flex-column gap-4 h-100">
 
                     <!-- بطاقة الإدخال اليدوي -->
-                    <div class="card tech-card shadow-lg">
-                        <div class="card-header tech-card-header d-flex align-items-center gap-2">
-                            <i class="bi bi-person-plus-fill text-primary fs-4"></i>
-                            <h5 class="mb-0 fw-bold">تسجيل بيانات ودرجات الطالب</h5>
+                    <div class="card campus-card shadow">
+                        <div class="card-header campus-card-header d-flex align-items-center gap-2">
+                            <i class="bi bi-person-plus-fill text-gold fs-4"></i>
+                            <h5 class="mb-0 fw-bold text-navy">تسجيل بيانات ودرجات الطالب</h5>
                         </div>
                         <div class="card-body p-4">
 
@@ -53,49 +61,49 @@
 
                             <!-- حقل اسم الطالب -->
                             <div class="mb-3">
-                                <label for="studentName" class="form-label fw-bold text-dark">
-                                    <i class="bi bi-person-badge text-primary me-1"></i> اسم الطالب بالكامل
+                                <label for="studentName" class="form-label fw-bold text-navy">
+                                    <i class="bi bi-person-badge text-gold me-1"></i> اسم الطالب بالكامل
                                 </label>
-                                <input type="text" class="form-control tech-input" id="studentName" placeholder="مثال: أحمد محمد محمود">
+                                <input type="text" class="form-control campus-input" id="studentName" placeholder="مثال: أحمد محمد محمود">
                             </div>
 
                             <!-- حقول درجات الثلاث مواد -->
                             <div class="row g-2 mb-3">
                                 <div class="col-md-4">
-                                    <label for="grade1" class="form-label fw-bold text-dark small">
-                                        <i class="bi bi-code-slash text-success me-1"></i> البرمجة (100)
+                                    <label for="grade1" class="form-label fw-bold text-navy small">
+                                        <i class="bi bi-code-slash text-gold me-1"></i> البرمجة (100)
                                     </label>
-                                    <input type="number" class="form-control tech-input" id="grade1" placeholder="0 - 100">
+                                    <input type="number" class="form-control campus-input" id="grade1" placeholder="0 - 100">
                                 </div>
                                 <div class="col-md-4">
-                                    <label for="grade2" class="form-label fw-bold text-dark small">
-                                        <i class="bi bi-database-fill text-warning me-1"></i> قواعد البيانات
+                                    <label for="grade2" class="form-label fw-bold text-navy small">
+                                        <i class="bi bi-database-fill text-gold me-1"></i> قواعد البيانات
                                     </label>
-                                    <input type="number" class="form-control tech-input" id="grade2" placeholder="0 - 100">
+                                    <input type="number" class="form-control campus-input" id="grade2" placeholder="0 - 100">
                                 </div>
                                 <div class="col-md-4">
-                                    <label for="grade3" class="form-label fw-bold text-dark small">
-                                        <i class="bi bi-hdd-network-fill text-info me-1"></i> الشبكات (100)
+                                    <label for="grade3" class="form-label fw-bold text-navy small">
+                                        <i class="bi bi-hdd-network-fill text-gold me-1"></i> الشبكات (100)
                                     </label>
-                                    <input type="number" class="form-control tech-input" id="grade3" placeholder="0 - 100">
+                                    <input type="number" class="form-control campus-input" id="grade3" placeholder="0 - 100">
                                 </div>
                             </div>
 
                             <!-- حقل نسبة الحضور -->
                             <div class="mb-4">
-                                <label for="attendance" class="form-label fw-bold text-dark">
-                                    <i class="bi bi-calendar-check-fill text-danger me-1"></i> نسبة الحضور (%)
+                                <label for="attendance" class="form-label fw-bold text-navy">
+                                    <i class="bi bi-calendar-check-fill text-gold me-1"></i> نسبة الحضور (%)
                                 </label>
-                                <input type="number" class="form-control tech-input" id="attendance" placeholder="أدخل النسبة من 0 إلى 100">
+                                <input type="number" class="form-control campus-input" id="attendance" placeholder="أدخل النسبة من 0 إلى 100">
                             </div>
 
                             <!-- أزرار التحكم -->
                             <div class="d-grid gap-2">
-                                <button type="button" id="addStudentBtn" class="btn btn-primary btn-lg fw-bold tech-btn-primary">
+                                <button type="button" id="addStudentBtn" class="btn btn-navy btn-lg fw-bold">
                                     <i class="bi bi-plus-circle-fill me-2"></i> إضافة طالب للنظام
                                 </button>
-                                <button type="button" id="mercyBtn" class="btn btn-warning btn-lg fw-bold text-dark tech-btn-warning">
-                                    <i class="bi bi-magic me-2"></i> تفعيل لجنة الرأفة (40 - 49)
+                                <button type="button" id="mercyBtn" class="btn btn-gold btn-lg fw-bold">
+                                    <i class="bi bi-award-fill me-2"></i> تفعيل لجنة الرأفة (40 - 49)
                                 </button>
                             </div>
 
@@ -103,22 +111,22 @@
                     </div>
 
                     <!-- بطاقة استيراد الدرجات من ملف التصحيح (CSV / JSON) -->
-                    <div class="card tech-card shadow-lg border-info">
-                        <div class="card-header bg-info bg-opacity-10 border-bottom border-info d-flex align-items-center justify-content-between">
+                    <div class="card campus-card shadow">
+                        <div class="card-header campus-card-header d-flex align-items-center justify-content-between gap-2">
                             <div class="d-flex align-items-center gap-2">
-                                <i class="bi bi-file-earmark-spreadsheet-fill text-info fs-4"></i>
-                                <h6 class="mb-0 fw-bold text-dark">استيراد درجات من ملف التصحيح</h6>
+                                <i class="bi bi-file-earmark-spreadsheet-fill text-gold fs-4"></i>
+                                <h6 class="mb-0 fw-bold text-navy">استيراد درجات من ملف التصحيح</h6>
                             </div>
-                            <button type="button" id="downloadSampleCsvBtn" class="btn btn-sm btn-outline-dark fw-semibold">
+                            <button type="button" id="downloadSampleCsvBtn" class="btn btn-sm btn-outline-navy fw-semibold">
                                 <i class="bi bi-download me-1"></i> ملف تجريبي CSV
                             </button>
                         </div>
                         <div class="card-body p-3">
                             <p class="small text-muted mb-2">
-                                اختر ملف <strong>CSV</strong> أو <strong>JSON</strong> صادر من ماكينة/نظام التصحيح بالأعمدة:
-                                <code>name,grade1,grade2,grade3,attendance</code>
+                                اختر ملف <strong>CSV</strong> أو <strong>JSON</strong> صادر من نظام التصحيح بالأعمدة:
+                                <code class="d-block mt-1">name,grade1,grade2,grade3,attendance</code>
                             </p>
-                            <input type="file" class="form-control tech-input" id="gradesFileInput" accept=".csv,.json,text/csv,application/json">
+                            <input type="file" class="form-control campus-input" id="gradesFileInput" accept=".csv,.json,text/csv,application/json">
                         </div>
                     </div>
 
@@ -130,14 +138,14 @@
                 <div class="d-flex flex-column gap-4 h-100">
 
                     <!-- صندوق قائمة الطلاب المضافين -->
-                    <div class="card tech-card shadow-lg">
-                        <div class="card-header tech-card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
+                    <div class="card campus-card shadow">
+                        <div class="card-header campus-card-header d-flex justify-content-between align-items-center flex-wrap gap-2">
                             <div class="d-flex align-items-center gap-2">
-                                <i class="bi bi-people-fill text-success fs-4"></i>
-                                <h5 class="mb-0 fw-bold">سجل الطلاب المسجلين بالنظام</h5>
+                                <i class="bi bi-people-fill text-gold fs-4"></i>
+                                <h5 class="mb-0 fw-bold text-navy">سجل الطلاب المسجلين بالنظام</h5>
                             </div>
                             <div class="d-flex align-items-center gap-2">
-                                <span id="studentsCountBadge" class="badge bg-primary rounded-pill">0 طلاب</span>
+                                <span id="studentsCountBadge" class="badge bg-navy rounded-pill px-3 py-2">0 طلاب</span>
                                 <button type="button" id="clearAllBtn" class="btn btn-sm btn-outline-danger fw-semibold">
                                     <i class="bi bi-trash3 me-1"></i> تفريغ الكل
                                 </button>
@@ -149,12 +157,12 @@
                             <div class="row g-2 mb-3">
                                 <div class="col-sm-7">
                                     <div class="input-group">
-                                        <span class="input-group-text bg-white"><i class="bi bi-search text-muted"></i></span>
-                                        <input type="text" id="searchStudentInput" class="form-control tech-input" placeholder="ابحث باسم الطالب...">
+                                        <span class="input-group-text bg-white border-end-0"><i class="bi bi-search text-navy"></i></span>
+                                        <input type="text" id="searchStudentInput" class="form-control campus-input border-start-0" placeholder="ابحث باسم الطالب...">
                                     </div>
                                 </div>
                                 <div class="col-sm-5">
-                                    <select id="sortStudentsSelect" class="form-select tech-input">
+                                    <select id="sortStudentsSelect" class="form-select campus-input">
                                         <option value="default">الترتيب: حسب الإضافة</option>
                                         <option value="avgDesc">المتوسط: من الأعلى للأقل</option>
                                         <option value="avgAsc">المتوسط: من الأقل للأعلى</option>
@@ -173,15 +181,15 @@
                     </div>
 
                     <!-- صندوق التقرير النهائي للجنة الرأفة -->
-                    <div class="card tech-card shadow-lg border-warning">
-                        <div class="card-header bg-warning bg-opacity-10 border-bottom border-warning d-flex align-items-center gap-2">
-                            <i class="bi bi-file-earmark-bar-graph-fill text-warning fs-4"></i>
-                            <h5 class="mb-0 fw-bold text-dark">التقرير النهائي للجنة الرأفة</h5>
+                    <div class="card campus-card shadow">
+                        <div class="card-header campus-card-header d-flex align-items-center gap-2">
+                            <i class="bi bi-file-earmark-bar-graph-fill text-gold fs-4"></i>
+                            <h5 class="mb-0 fw-bold text-navy">التقرير النهائي للجنة الرأفة</h5>
                         </div>
                         <div class="card-body p-4">
                             <div id="mercyReportBox">
                                 <div class="text-center text-muted py-3">
-                                    <i class="bi bi-clipboard-data fs-2 d-block mb-2 text-warning"></i>
+                                    <i class="bi bi-clipboard-data fs-2 d-block mb-2 text-gold"></i>
                                     اضغط على زر <strong>"تفعيل لجنة الرأفة"</strong> لفحص الطلاب المتعثرين (المتوسط من 40 إلى 49) وإصدار التقرير.
                                 </div>
                             </div>
@@ -193,6 +201,13 @@
 
         </div>
     </div>
+
+    <!-- تذييل جامعي -->
+    <footer class="campus-footer py-3 mt-auto">
+        <div class="container d-flex justify-content-center align-items-center small text-white-50">
+            <span><i class="bi bi-shield-lock-fill text-gold me-1"></i> نظام إدارة النتائج الأكاديمية</span>
+        </div>
+    </footer>
 
     <!-- ربط ملف الجافا سكريبت -->
     <script src="js/main.js"></script>
